@@ -1,0 +1,6 @@
+<div [attr.data-color]="color()"
+  [attr.data-value]="value()"
+  class="card">
+  <input type="radio" name="{{owner()}}-card" value="{{ owner() }}-{{ index() }}" />
+  <span>{{ value() == 'unknown' ? '?' : value() }}</span>
+</div>
